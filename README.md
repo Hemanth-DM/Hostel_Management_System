@@ -93,7 +93,7 @@ The system manages the following information:
 
 ## Live Demo
 
-Deployed Website: hostel-management-system-aiet.up.railway.app
+Deployed Website: https://hostel-management-system-aiet.up.railway.app/dashboard
 
 # Screenshots
 
