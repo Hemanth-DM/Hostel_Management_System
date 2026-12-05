@@ -97,4 +97,62 @@ Deployed Website: https://hostel-management-system-aiet.up.railway.app
 
 # Screenshots
 
- ## Home Page
+ ## Dashboard
+
+ <img width="1912" height="1101" alt="Dashboard" src="https://github.com/user-attachments/assets/bdcea09a-6e10-486f-9b50-5d8dad3f9429" />
+
+ ## Add Student
+
+ <img width="1795" height="872" alt="ADD STUDENT" src="https://github.com/user-attachments/assets/6341e804-05b7-4fd9-b112-211dbc996a3d" />
+
+ <img width="932" height="672" alt="ADD SUCESS" src="https://github.com/user-attachments/assets/dd655f46-d031-4ed8-b898-d057603bcb6c" />
+
+ ## View Student
+ <img width="1772" height="1081" alt="View student" src="https://github.com/user-attachments/assets/6d29b28a-0e69-440c-a248-5434cb341e5f" />
+
+ ## Edit Student
+
+ <img width="662" height="692" alt="Edit Student1" src="https://github.com/user-attachments/assets/b7fcbc16-2c4a-45fb-93db-85acc7528a95" />
+
+ <img width="1282" height="247" alt="edited successful" src="https://github.com/user-attachments/assets/84736c10-12d0-4a3b-bfba-9a4b5bda6266" />
+
+ ## Delete Student
+
+ <img width="802" height="310" alt="delete student" src="https://github.com/user-attachments/assets/f8e5b715-58c5-4caa-aab1-e4f3f655b480" />
+
+ <img width="1330" height="837" alt="Deleted sucessful" src="https://github.com/user-attachments/assets/78f38c47-d58a-41bc-a7be-f05b3b896e15" />
+
+ ## Reports
+
+ <img width="1842" height="945" alt="REPORTS" src="https://github.com/user-attachments/assets/3c95f0d1-e3d2-4c42-98cd-e52d637a9eea" />
+
+ ## Reports of Pending fees
+
+ <img width="1697" height="377" alt="students pending fee show" src="https://github.com/user-attachments/assets/36efd952-ab2b-4a73-ac74-91079391a2b3" />
+
+ <img width="1591" height="682" alt="Reports of pending fees" src="https://github.com/user-attachments/assets/201b214b-153a-48c9-a521-9a69bf312e59" />
+
+ ## Reports of Students in Particular Room
+
+ <img width="1612" height="602" alt="ROOM SHOW" src="https://github.com/user-attachments/assets/491dde10-930b-4a38-8240-7eaba6272946" />
+
+ ## Reports of Admission Date
+
+<img width="1362" height="282" alt="students admitted show" src="https://github.com/user-attachments/assets/40d4ed57-754d-46f0-ba70-cea26dbc0906" />
+
+ <img width="1572" height="737" alt="admission report" src="https://github.com/user-attachments/assets/52fd75aa-8517-46a9-8cf4-ffb4db58a9b0" />
+
+
+ ## Author
+
+*Name:* Hemanth DM  
+*USN:* 4AL24CS086
+
+
+
+
+
+
+
+
+
